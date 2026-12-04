@@ -1,0 +1,19 @@
+# Build output
+target/
+out/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local secrets (never commit passwords)
+.env
+*.local
+
+# OS files
+Thumbs.db
+.DS_Store
